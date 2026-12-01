@@ -5,7 +5,7 @@ descricao: Que dados o sítio do Pau Ferro Atelier recolhe, o que guarda no seu 
 
 # Política de privacidade
 
-_Última actualização: 24 de novembro de 2026_
+_Última atualização: 24 de novembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -13,7 +13,7 @@ O responsável pelo tratamento é **Bruno Miguel Ferreira Leal** (**Pau Ferro At
 
 Pode contactar-nos pelo telefone **916 862 737** (Chamada para a rede móvel nacional) ou por **geralpauferro@outlook.pt**.
 
-Não temos encarregado de protecção de dados, por não estarmos abrangidos por essa obrigação.
+Não temos encarregado de proteção de dados, por não estarmos abrangidos por essa obrigação.
 
 ## Este sítio não recolhe dados de quem o visita
 
@@ -21,7 +21,7 @@ Este sítio é uma montra e **não tem formulários**. Não usa análise de trá
 
 **Não instalamos cookies.**
 
-## As duas excepções, ditas com clareza
+## As duas exceções, ditas com clareza
 
 **O mapa.** Na página de contactos há um mapa fornecido pela Google. Só é carregado **depois de o autorizar**, em «Carregar o mapa»: enquanto não carregar no botão, nada é pedido à Google e nenhum cookie é instalado. Se o autorizar, a Google (Google Ireland Ltd., com a Google LLC nos Estados Unidos) recebe o seu endereço IP e pode instalar cookies no seu aparelho; a transferência para os Estados Unidos assenta no Data Privacy Framework UE-EUA, de que a Google LLC consta. Aplicam-se então as políticas da Google, que pode consultar em [policies.google.com/privacy](https://policies.google.com/privacy).
 
@@ -31,13 +31,13 @@ Este sítio é uma montra e **não tem formulários**. Não usa análise de trá
 
 Se nos telefonar, escrever ou mandar mensagem por WhatsApp, ficamos com os dados que nos der — normalmente o número, o nome e o que nos contar sobre a peça que procura. A base legal é a execução de diligências pré-contratuais a seu pedido, nos termos do artigo 6.º, n.º 1, alínea b) do RGPD.
 
-Se encomendar uma peça, tratamos os dados necessários ao contrato, à facturação e à garantia. A base legal é a execução do contrato e o cumprimento de obrigações legais.
+Se encomendar uma peça, tratamos os dados necessários ao contrato, à faturação e à garantia. A base legal é a execução do contrato e o cumprimento de obrigações legais.
 
-O **WhatsApp** é um serviço da Meta. Se optar por falar connosco por aí, a conversa passa pelos servidores dela e aplicam-se as políticas da Meta. Tem sempre a alternativa do telefone e do correio electrónico.
+O **WhatsApp** é um serviço da Meta. Se optar por falar connosco por aí, a conversa passa pelos servidores dela e aplicam-se as políticas da Meta. Tem sempre a alternativa do telefone e do correio eletrónico.
 
 ## Durante quanto tempo
 
-Pedidos de orçamento e contactos que não deram origem a encomenda: 12 meses depois da última troca de mensagens. Encomendas, documentos de venda e facturas: 10 anos, por obrigação fiscal (Código do IVA, artigo 52.º). Documentação de garantia: durante o prazo da garantia legal, de 3 anos a contar da entrega, e mais 3 anos.
+Pedidos de orçamento e contactos que não deram origem a encomenda: 12 meses depois da última troca de mensagens. Encomendas, documentos de venda e faturas: 10 anos, por obrigação fiscal (Código do IVA, artigo 52.º). Documentação de garantia: durante o prazo da garantia legal, de 3 anos a contar da entrega, e mais 3 anos.
 
 ## A quem comunicamos
 

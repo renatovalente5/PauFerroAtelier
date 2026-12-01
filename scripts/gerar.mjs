@@ -483,7 +483,7 @@ function paginaInicial() {
       <li class="passo"><span class="passo__n">2</span><h3>A resina</h3>
         <p>A resina epóxi preenche o que a madeira deixou em aberto, na cor combinada consigo.</p></li>
       <li class="passo"><span class="passo__n">3</span><h3>O acabamento</h3>
-        <p>Lixagem por fases até a superfície ficar contínua entre madeira e resina, e protecção final.</p></li>
+        <p>Lixagem por fases até a superfície ficar contínua entre madeira e resina, e proteção final.</p></li>
       <li class="passo"><span class="passo__n">4</span><h3>A entrega</h3>
         <p>A peça é montada e entregue pronta a usar. Cada uma é feita de raiz para quem a encomendou.</p></li>
     </ol>
@@ -915,7 +915,7 @@ function paginaResina() {
       <li class="passo"><span class="passo__n">3</span><h3>O tempo</h3>
         <p>Vazada em grande espessura, a resina leva dias a endurecer por completo, e não horas. Só depois a peça sai do molde.</p></li>
       <li class="passo"><span class="passo__n">4</span><h3>O acabamento</h3>
-        <p>O tampo é aplanado e lixado por fases até madeira e resina serem uma superfície contínua, e leva a protecção final. Depois vêm os pés, e a entrega da peça pronta a usar.</p></li>
+        <p>O tampo é aplanado e lixado por fases até madeira e resina serem uma superfície contínua, e leva a proteção final. Depois vêm os pés, e a entrega da peça pronta a usar.</p></li>
     </ol>
   </div>
 </section>
@@ -941,10 +941,10 @@ function paginaResina() {
         <h2 class="h-secao h-secao--espaco">Cuidados</h2>
         <div class="texto">
         <ul>
-          <li>No dia-a-dia, um pano húmido e um pouco de sabão neutro chegam.</li>
+          <li>No dia a dia, um pano húmido e um pouco de sabão neutro chegam.</li>
           <li>Nada de esfregões, pós abrasivos ou solventes como a acetona: riscam a superfície ou tiram-lhe o brilho.</li>
-          <li>Tachos e travessas quentes vão sempre para cima de uma base. A resina não gosta de calor directo e pode ficar marcada.</li>
-          <li>Ao sol directo, todos os dias, a madeira e a resina mudam de tom com o tempo. Junto a uma janela, uma cortina ajuda.</li>
+          <li>Tachos e travessas quentes vão sempre para cima de uma base. A resina não gosta de calor direto e pode ficar marcada.</li>
+          <li>Ao sol direto, todos os dias, a madeira e a resina mudam de tom com o tempo. Junto a uma janela, uma cortina ajuda.</li>
         </ul>
         </div>
       </div>
@@ -962,7 +962,7 @@ function paginaResina() {
       <h3>O que é uma mesa rio?</h3>
       <p>É uma mesa em que a resina ocupa o espaço entre duas tábuas de borda natural e corre de uma ponta à outra, como um rio entre duas margens. Em inglês chama-se <i lang="en">river table</i>.</p>
       <h3>As mesas são feitas à medida?</h3>
-      <p>Todas. Cada peça é fabricada por encomenda, com a medida, a madeira e a cor da resina combinadas consigo. As que se vêem neste site já foram entregues: mostram o que fazemos, e fazemos outra à sua medida.</p>
+      <p>Todas. Cada peça é fabricada por encomenda, com a medida, a madeira e a cor da resina combinadas consigo. As que se veem neste site já foram entregues: mostram o que fazemos, e fazemos outra à sua medida.</p>
       <h3>Posso ver uma mesa ao vivo?</h3>
       <p>O atelier fica em Valongo, no distrito do Porto, e recebe por marcação. Ligue ou mande mensagem para combinar o dia.</p>
       <h3>Como peço um orçamento?</h3>

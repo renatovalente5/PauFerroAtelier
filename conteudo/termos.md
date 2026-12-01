@@ -5,21 +5,21 @@ descricao: Condições de encomenda de peças por medida ao Pau Ferro Atelier, g
 
 # Termos e condições
 
-_Última actualização: 24 de novembro de 2026_
+_Última atualização: 24 de novembro de 2026_
 
 ## Quem somos
 
-Este sítio é do **Pau Ferro Atelier**, de **Bruno Miguel Ferreira Leal**, empresário em nome individual, com o número de identificação fiscal **247898511**, a exercer actividade de marcenaria na **Rua do Girassol, 50, 4440-365 Sobrado, Valongo** (distrito do Porto), com visitas por marcação.
+Este sítio é do **Pau Ferro Atelier**, de **Bruno Miguel Ferreira Leal**, empresário em nome individual, com o número de identificação fiscal **247898511**, a exercer atividade de marcenaria na **Rua do Girassol, 50, 4440-365 Sobrado, Valongo** (distrito do Porto), com visitas por marcação.
 
-Contactos: telefone **916 862 737** (Chamada para a rede móvel nacional) e correio electrónico **geralpauferro@outlook.pt**.
+Contactos: telefone **916 862 737** (Chamada para a rede móvel nacional) e correio eletrónico **geralpauferro@outlook.pt**.
 
-Esta informação é prestada nos termos do artigo 10.º do **Decreto-Lei n.º 7/2004**, de 7 de janeiro, que regula o comércio electrónico.
+Esta informação é prestada nos termos do artigo 10.º do **Decreto-Lei n.º 7/2004**, de 7 de janeiro, que regula o comércio eletrónico.
 
 ## O que este sítio é, e o que não é
 
 Este sítio é uma **montra**. Não é uma loja: não há aqui carrinho de compras, não se faz nenhum pagamento e não se conclui nenhum contrato. As peças mostradas **já foram fabricadas e entregues** a clientes — servem para mostrar o trabalho do atelier, e não estão à venda.
 
-Todas as peças são **fabricadas por encomenda**. Cada encomenda é acordada caso a caso, por telefone, correio electrónico ou WhatsApp, e as condições concretas — madeira, medidas, cor da resina, acabamento, prazo e preço — ficam definidas nesse acordo.
+Todas as peças são **fabricadas por encomenda**. Cada encomenda é acordada caso a caso, por telefone, correio eletrónico ou WhatsApp, e as condições concretas — madeira, medidas, cor da resina, acabamento, prazo e preço — ficam definidas nesse acordo.
 
 ## Orçamentos
 
@@ -60,4 +60,4 @@ As fotografias e os textos deste sítio são do Pau Ferro Atelier. As peças mos
 
 ## Reclamações
 
-Ver a página [Resolução de litígios](../resolucao-de-litigios/) e o [Livro de Reclamações electrónico](https://www.livroreclamacoes.pt/inicio).
+Ver a página [Resolução de litígios](../resolucao-de-litigios/) e o [Livro de Reclamações eletrónico](https://www.livroreclamacoes.pt/inicio).

@@ -5,7 +5,7 @@ descricao: Como reclamar e a que entidade de resolução alternativa de litígio
 
 # Resolução de litígios
 
-_Última actualização: 22 de outubro de 2026_
+_Última atualização: 22 de outubro de 2026_
 
 ## Fale connosco primeiro
 
@@ -13,7 +13,7 @@ Quase tudo se resolve com um telefonema. Ligue **916 862 737** (Chamada para a r
 
 ## Livro de Reclamações
 
-Pode apresentar reclamação no **Livro de Reclamações electrónico**, em [livroreclamacoes.pt](https://www.livroreclamacoes.pt/inicio). A reclamação segue automaticamente para a entidade competente (a ASAE).
+Pode apresentar reclamação no **Livro de Reclamações eletrónico**, em [livroreclamacoes.pt](https://www.livroreclamacoes.pt/inicio). A reclamação segue automaticamente para a entidade competente (a ASAE).
 
 ## Entidades de resolução alternativa de litígios
 
@@ -23,4 +23,4 @@ Para quem vive na Área Metropolitana do Porto, onde **Valongo** se inclui, o ce
 
 ## Sobre a plataforma europeia de resolução de litígios em linha
 
-Muitos sítios ainda remetem para a plataforma ODR da Comissão Europeia. **Essa plataforma foi desactivada em 20 de julho de 2025** e deixou de aceitar reclamações, pelo que não a indicamos aqui — um link para lá seria mandar o consumidor a um sítio que já não existe.
+Muitos sítios ainda remetem para a plataforma ODR da Comissão Europeia. **Essa plataforma foi desativada em 20 de julho de 2025** e deixou de aceitar reclamações, pelo que não a indicamos aqui — um link para lá seria mandar o consumidor a um sítio que já não existe.
