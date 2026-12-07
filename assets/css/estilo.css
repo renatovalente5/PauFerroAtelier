@@ -18,6 +18,11 @@
    ========================================================================== */
 
 :root {
+  /* «light dark» (aqui e na meta do gerar.mjs), sem nenhum estilo escuro: o navegador das apps da Meta no Android,
+     com o telemóvel em modo escuro, escurece sozinho as páginas que não o dizem («only light» não chega). Como as
+     cores do site são todas explícitas, ele fica claro; o que o browser desenharia em escuro é desenhado aqui. */
+  color-scheme: light dark;
+
   /* tinta e papel — o mundo do logótipo */
   --tinta: #1C1A18;
   --tinta-2: #57514A;          /* 7,3:1 sobre o papel */
