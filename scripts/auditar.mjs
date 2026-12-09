@@ -66,7 +66,7 @@ const EXTERNOS_OK = [
   'schema.org', 'https://schema.org',
   /* os centros de arbitragem, a lista da DGC e a CNPD, tal como a biblioteca
      legal-comum os liga — lidos dela, para não discordarem do que foi gerado */
-  ...CENTROS.map((c) => new URL(c.sitio).host),
+  ...CENTROS.filter((c) => c.sitio).map((c) => new URL(c.sitio).host), // sem sítio (o CIMARA, legal-comum 1.1.7) não há ligação
   new URL(LISTA_DGC_URL).host,
   new URL(CNPD_URL).host,
 ];
