@@ -1118,12 +1118,12 @@ const BLOCOS = {
   /* 3 anos a contar da entrega (DL 84/2021), dito antes de o cliente ficar
      vinculado; a cláusula sobre a madeira fica como está, à espera do advogado. */
   GARANTIA: () => `<p>${esc(GARANTIA_BENS)}</p>`,
-  /* Quem recebe mesmo dados: o GitHub (alojamento), a Microsoft (a caixa
-     Outlook.com do email), a Google (o mapa, só depois do clique) e a Meta
-     (WhatsApp, Instagram e Facebook). Sem formulários, o Renato não é
-     subcontratante aqui. */
+  /* Quem recebe mesmo dados: a Cloudflare (alojamento, desde 14 dez 2026, e
+     DNS), a Microsoft (a caixa Outlook.com do email), a Google (o mapa, só
+     depois do clique) e a Meta (WhatsApp, Instagram e Facebook). Sem
+     formulários, o Renato não é subcontratante aqui. */
   DESTINATARIOS: () => destinatariosHtml(
-    { alojamento: 'github-pages', email: 'microsoft', mapas: 'google', whatsapp: true, instagram: true, facebookPage: true },
+    { alojamento: 'cloudflare', dns: 'cloudflare', email: 'microsoft', mapas: 'google', whatsapp: true, instagram: true, facebookPage: true },
     { formato: 'lista' },
   ),
   META: () => `<p>${esc(FRASE_PAGINA_META)}</p>`,

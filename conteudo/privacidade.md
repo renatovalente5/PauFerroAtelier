@@ -5,7 +5,7 @@ descricao: Que dados o sítio do Pau Ferro Atelier recolhe, o que guarda no seu 
 
 # Política de privacidade
 
-_Última atualização: 24 de novembro de 2026_
+_Última atualização: 15 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -55,6 +55,6 @@ Os serviços de que nos servimos, e que por isso tratam dados por nossa conta ou
 
 ## Alojamento
 
-O sítio está alojado no GitHub Pages (GitHub, Inc.). O alojamento implica o processamento técnico do endereço IP nos registos do servidor, necessário para entregar as páginas e para segurança. Não temos acesso a esses registos nem os usamos para analisar visitas.
+O sítio está alojado na Cloudflare (Cloudflare, Inc.). O alojamento implica o processamento técnico do endereço IP nos registos do servidor, necessário para entregar as páginas e para segurança. Não temos acesso a esses registos nem os usamos para analisar visitas.
 
-O GitHub tem sede nos Estados Unidos, pelo que este processamento envolve uma transferência para fora do Espaço Económico Europeu. A transferência assenta na certificação do GitHub no **Data Privacy Framework** UE-EUA.
+A Cloudflare tem sede nos Estados Unidos, pelo que este processamento envolve uma transferência para fora do Espaço Económico Europeu. A transferência assenta na certificação da Cloudflare no **Data Privacy Framework** UE-EUA.

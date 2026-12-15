@@ -3,7 +3,9 @@
 Sítio do atelier de marcenaria **Pau Ferro**, em Valongo, Porto: mesas em madeira
 maciça e resina epóxi, fabricadas por encomenda.
 
-Site estático, sem dependências, gerado por um script de Node e publicado no
+Site estático, sem dependências, gerado por um script de Node e publicado, desde
+14 dez 2026, num Worker da Cloudflare só de ficheiros (`pauferroatelier-site`, na
+rota `pauferroatelier.pt/*`) pelo `.github/workflows/publicar.yml` — já não no
 GitHub Pages. Sem framework, sem `node_modules`, sem pedidos a terceiros — a
 página que o visitante recebe é a que está no disco.
 
