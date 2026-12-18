@@ -19,7 +19,7 @@ Pode apresentar reclamação no **Livro de Reclamações eletrónico**, em [livr
 
 {{RAL}}
 
-Para quem vive na Área Metropolitana do Porto, onde **Valongo** se inclui, o centro é o **CICAP — Centro de Informação de Consumo e Arbitragem do Porto**: Rua Damião de Góis, 31 — Loja 6, 4050-225 Porto · telefone 225 508 349 · [cicap@cicap.pt](mailto:cicap@cicap.pt).
+Para quem vive na Área Metropolitana do Porto, onde **Valongo** se inclui, o centro é o **CICAP — Centro de Informação de Consumo e Arbitragem do Porto**: Rua Damião de Góis, 31 — Loja 6, 4050-225 Porto · telefone 225 508 349 (Chamada para a rede fixa nacional) · [cicap@cicap.pt](mailto:cicap@cicap.pt).
 
 ## Sobre a plataforma europeia de resolução de litígios em linha
 

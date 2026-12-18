@@ -155,6 +155,12 @@ for (const f of paginas) {
   const nums = (h.match(RE_TELEFONE) || []).length;
   const notas = (h.match(/\(Chamada para a rede móvel nacional\)/g) || []).length;
   if (nums && !notas) mal(n, 'mostra o telefone sem a nota do custo da chamada');
+  /* Os números das entidades de fora (o CICAP) também se veem: um «telefone 2xx xxx xxx» (fixo) leva logo a seguir
+     «(Chamada para a rede fixa nacional)». O do atelier, um telemóvel, confere-se acima. */
+  const semEtiquetas = h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+  for (const m of semEtiquetas.matchAll(/[Tt]elefone:?\s*(2\d{2}\s?\d{3}\s?\d{3})(?!\d)(.{0,60})/g)) {
+    if (!/^\s*\(Chamada para a rede fixa nacional\)/.test(m[2])) mal(n, `o telefone fixo ${m[1]} sem «(Chamada para a rede fixa nacional)» logo a seguir`);
+  }
 
   /* 8. JSON-LD tem de ser JSON válido — e não pode declarar `Product` sem
         preço. A Google recusa um Product sem `offers`, `review` ou
