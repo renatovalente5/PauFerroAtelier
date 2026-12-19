@@ -14,32 +14,61 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
   /* ------------------------------------------------------------------------
-     1. O cabeçalho encolhe ao descer e volta a crescer no topo.
+     1. O cabeçalho encolhe ao descer e volta a crescer no topo, a acompanhar o
+        dedo (o Renato, 19 dez 2026: a subir depressa até ao topo, chegava
+        pequeno e só depois crescia — «tem de ser fluido e ir direto para o
+        sitio certo»).
 
-     Os dois limiares são diferentes de propósito — encolhe aos 90 px, volta a
-     crescer só abaixo dos 40. Com um limiar único, uma página parada em cima da
-     fronteira fica a piscar entre os dois estados, porque a própria mudança de
-     altura do cabeçalho move o scroll e volta a disparar o teste.
+     A posição é toda do CSS (dois `sticky`, ver o cabeçalho no estilo.css):
+     se viesse daqui, chegava um fotograma atrasada e saltava. Daqui só vem o
+     --p, de 0 no topo a 1 depois de descer a diferença entre a altura grande
+     e a pequena (--topo-max e --topo-min no CSS), que faz o tamanho do
+     logótipo. As medidas leem-se ao abrir, no resize, no load e quando muda o
+     «reduzir movimento», nunca a cada fotograma; e só com o CSS carregado:
+     medir antes dele fazia o Safari calcular os estilos sem o CSS, e o
+     logótipo animava quando ele chegasse. Enquanto não houver medidas, volta
+     a medir ao rolar.
+
+     A linha de baixo (a classe) continua com dois limiares de propósito —
+     entra aos 90 px e só sai abaixo dos 40: com um limiar único, um dedo
+     parado em cima da fronteira punha-a a piscar.
   ------------------------------------------------------------------------ */
   const topo = $('#topo');
   const subir = $('#subir');
+  const folhas = $$('link[rel="stylesheet"]');
+  const reduzir = matchMedia('(prefers-reduced-motion: reduce)');
   let encolhido = false;
+  let encolher = 0, medido = false, pAgora = -1;
+
+  function medir() {
+    if (!topo || !folhas.every((l) => !!l.sheet)) return;
+    const cs = getComputedStyle(topo);
+    const max = parseFloat(cs.getPropertyValue('--topo-max'));
+    const min = parseFloat(cs.getPropertyValue('--topo-min'));
+    medido = Number.isFinite(max) && Number.isFinite(min);
+    encolher = medido ? Math.max(0, max - min) : 0;
+  }
 
   function aoRolar() {
     const y = window.scrollY;
     if (!encolhido && y > 90) { encolhido = true; topo?.classList.add('topo--encolhido'); }
     else if (encolhido && y < 40) { encolhido = false; topo?.classList.remove('topo--encolhido'); }
     subir?.classList.toggle('subir--dentro', y > 700);
+    if (!medido) medir();
+    if (!medido) return;
+    // sem diferença entre as alturas («reduzir movimento») fica logo pequeno
+    const p = encolher ? Math.round(Math.min(1, Math.max(0, y / encolher)) * 1000) / 1000 : 1;
+    if (p !== pAgora) { pAgora = p; topo.style.setProperty('--p', String(p)); }
   }
+  const remedir = () => { medido = false; aoRolar(); };
 
-  /* Um único listener passivo com um pedido de animação pelo meio: o handler
-     nunca corre mais do que uma vez por frame, e nunca bloqueia o scroll. */
-  let agendado = false;
-  addEventListener('scroll', () => {
-    if (agendado) return;
-    agendado = true;
-    requestAnimationFrame(() => { agendado = false; aoRolar(); });
-  }, { passive: true });
+  /* Um único listener passivo, que nunca bloqueia o scroll; o que faz é pouco
+     (a classe e o --p só mudam quando mudam). */
+  addEventListener('scroll', aoRolar, { passive: true });
+  addEventListener('resize', remedir, { passive: true });
+  addEventListener('load', remedir);
+  folhas.forEach((l) => l.addEventListener('load', remedir));
+  reduzir.addEventListener?.('change', remedir);
   aoRolar();
 
   subir?.addEventListener('click', () => {
@@ -71,7 +100,8 @@
       btnMenu.setAttribute('aria-label', 'Fechar menu');
       /* Com o menu aberto o cabeçalho volta ao tamanho grande: é o espaço que
          o menu reserva no topo, e assim o logótipo e o botão de fechar caem
-         exactamente onde estavam antes de abrir. */
+         exactamente onde estavam antes de abrir. O tamanho é do CSS
+         (`.menu-aberto .topo`); aqui sai a linha de baixo. */
       topo?.classList.remove('topo--encolhido');
       focaveis()[0]?.focus();
     }

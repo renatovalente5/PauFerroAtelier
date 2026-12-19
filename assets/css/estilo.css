@@ -141,26 +141,53 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 .ligacao svg { width: 16px; height: 16px; }
 
 /* --------------------------------------------------------------- cabeçalho */
-/* O logótipo entra grande e encolhe ao descer, a pedido. As alturas estão
-   escritas à mão e não em `var()`: com a variável redefinida num ANCESTRAL, a
-   transição do Chrome não reage e a altura fica presa no valor inicial. */
+/* O logótipo entra grande e encolhe ao descer, a pedido. Desde 19 dez 2026
+   encolhe A ACOMPANHAR O DEDO, e não de uma vez ao passar os 90 px: a subir
+   depressa até ao topo, o cabeçalho chegava pequeno e só depois crescia (o
+   Renato: «tem de ser fluido e ir direto para o sitio certo»).
+
+   A POSIÇÃO é toda do CSS, com dois `sticky` encaixados. O cabeçalho tem sempre
+   a altura grande (--topo-max) e prende-se com a diferença para a pequena (Δ)
+   fora do ecrã, por cima (`top: -Δ`): ao descer, encurta à mesma velocidade da
+   página. Lá dentro, a barra (logótipo, menu e botões) tem a altura pequena,
+   começa a Δ/2 do cimo, ao centro da altura grande, e prende-se ao cimo do
+   ecrã. O deslizar corre à parte do JavaScript (Safari do iPhone, Chrome): o
+   que viesse dele chegava um fotograma atrasado e saltava. Do site.js só vem o
+   --p, de 0 no topo a 1 depois de descer Δ, que faz o TAMANHO do logótipo, com
+   uma transição curta para crescer sem salto. A linha de baixo continua a
+   aparecer aos 90 px (a classe topo--encolhido).
+
+   O cabeçalho fica no fluxo com a altura grande e já não empurra a página ao
+   encolher. É `flow-root` para a margem de cima da barra não sair por cima
+   dele e o empurrar. As medidas são as de antes; as do cabeçalho contam a
+   linha de baixo (1 px), e por isso a barra tem a pequena menos 1 px:
+                 cabeçalho    barra      logótipo
+   computador    117 → 85    116 → 84    80 → 62
+   telemóvel      85 → 71     84 → 70    58 → 50 */
 .topo {
-  position: sticky; top: 0; z-index: 60;
+  --topo-max: 117px; --topo-min: 85px; --logo-max: 80px; --logo-min: 62px; --p: 0;
+  --delta: calc(var(--topo-max) - var(--topo-min));
+  position: sticky; top: calc(-1 * var(--delta)); z-index: 60;
+  display: flow-root; height: var(--topo-max);
   background: rgba(250, 249, 246, .92);
   backdrop-filter: saturate(1.4) blur(12px);
   -webkit-backdrop-filter: saturate(1.4) blur(12px);
   border-bottom: 1px solid transparent;
-  transition: border-color var(--t), background var(--t);
+  transition: border-color var(--t), background var(--t), top var(--t);
 }
 .topo--encolhido { border-bottom-color: var(--borda); }
-.topo__barra {
-  max-width: var(--larg); margin-inline: auto; padding-inline: var(--gutter);
-  height: 116px; display: flex; align-items: center; gap: 2rem;
-  transition: height var(--t);
-}
 /* 84 e não 78: a barra encolhida tem de acomodar um logótipo de 62 px com
    folga. A diferença para os 116 do estado normal continua a notar-se. */
-.topo--encolhido .topo__barra { height: 84px; }
+.topo__barra {
+  position: sticky; top: 0;
+  max-width: var(--larg); margin: calc(var(--delta) / 2) auto 0; padding-inline: var(--gutter);
+  height: calc(var(--topo-min) - 1px); display: flex; align-items: center; gap: 2rem;
+}
+/* Com o menu do telemóvel aberto, o cabeçalho volta ao tamanho grande, como
+   antes: é o espaço que o menu reserva no topo (--h-topo). A parte que estava
+   fora do ecrã desce (`top: 0`, com a transição do `top`) e o logótipo cresce;
+   o `!important` é porque o --p vem do site.js, no próprio elemento. */
+.menu-aberto .topo { top: 0; --p: 0 !important; }
 .marca { flex: none; margin-right: auto; }
 /* O logótipo vive dentro da barra e o tecto é o espaço livre acima e abaixo —
    o desenho já vem sem margem branca, foi recortada em `scripts/logotipo.py`.
@@ -168,9 +195,12 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 
    Ao descer, encolhe pouco de propósito: 80 → 62, e não 80 → 52 como esteve.
    Um logótipo que se reduz a metade dá a sensação de que a marca desaparece
-   assim que se começa a ler. */
-.marca img { height: 80px; width: auto; transition: height var(--t); }
-.topo--encolhido .marca img { height: 62px; }
+   assim que se começa a ler.
+
+   A altura sai do --p (alturas a sério, nunca `scale()`, que desfoca). A
+   transição (.25 s, ease-out) é para crescer sem salto quando o --p chega um
+   fotograma atrasado: os 18 px nunca andam mais de 2,5 px num fotograma. */
+.marca img { height: calc(var(--logo-max) - (var(--logo-max) - var(--logo-min)) * var(--p)); width: auto; transition: height .25s ease-out; }
 
 .topo__nav { display: flex; align-items: center; gap: 2rem; }
 .topo__link {
@@ -207,13 +237,15 @@ body.menu-aberto .hamburger span::after { top: 0; transform: rotate(-45deg); }
 @media (max-width: 900px) {
   .topo__nav, .topo__cta { display: none; }
   .hamburger { display: flex; }
-  .topo__barra { height: 84px; }
-  .topo--encolhido .topo__barra { height: 70px; }
-  .marca img { height: 58px; }
-  .topo--encolhido .marca img { height: 50px; }
+  .topo { --topo-max: 85px; --topo-min: 71px; --logo-max: 58px; --logo-min: 50px; }
   /* O bloqueio do scroll vive na media query para se libertar sozinho se a
      janela crescer com o menu aberto — não depende de nenhum evento. */
   body.menu-aberto { overflow: hidden; }
+}
+/* Com «reduzir movimento», o cabeçalho e o logótipo ficam logo pequenos e não
+   mexem. Depois da regra do telemóvel, para ganhar às medidas dele. */
+@media (prefers-reduced-motion: reduce) {
+  .topo { --topo-max: var(--topo-min); --logo-max: var(--logo-min); }
 }
 
 /* ------------------------------------------------- menu de ecrã inteiro */
