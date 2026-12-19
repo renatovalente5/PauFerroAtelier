@@ -112,7 +112,8 @@
       btnMenu.setAttribute('aria-label', 'Abrir menu');
       encolhido = false;
       aoRolar();
-      if (devolverFoco) (ultimoFoco instanceof HTMLElement ? ultimoFoco : btnMenu).focus();
+      // sem rolar: a página fica onde estava quando o menu abriu
+      if (devolverFoco) (ultimoFoco instanceof HTMLElement ? ultimoFoco : btnMenu).focus({ preventScroll: true });
     }
 
     const aberto = () => document.body.classList.contains('menu-aberto');
