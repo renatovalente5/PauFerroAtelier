@@ -5,7 +5,7 @@ descricao: Que dados o sítio do Pau Ferro Atelier recolhe, o que guarda no seu 
 
 # Política de privacidade
 
-_Última atualização: 15 de dezembro de 2026_
+_Última atualização: 22 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -15,9 +15,11 @@ Pode contactar-nos pelo telefone **916 862 737** (Chamada para a rede móvel nac
 
 Não temos encarregado de proteção de dados, por não estarmos abrangidos por essa obrigação.
 
-## Este sítio não recolhe dados de quem o visita
+## Este sítio não recolhe dados pessoais de quem o visita
 
-Este sítio é uma montra e **não tem formulários**. Não usa análise de tráfego, não tem publicidade, não integra redes sociais e não carrega tipos de letra nem outros recursos de terceiros. Navegar por aqui não deixa dados connosco.
+Este sítio é uma montra e **não tem formulários**. Não tem publicidade, não integra redes sociais e não carrega tipos de letra nem outros recursos de terceiros.
+
+Para saber quantas visitas o sítio tem, contamos as páginas vistas no próprio sítio, sem guardar nada no seu navegador nem o endereço IP: só a página, de onde veio a visita (por exemplo, do Google) e o país. A base legal é o nosso interesse legítimo, nos termos do artigo 6.º, n.º 1, alínea f) do RGPD.
 
 **Não instalamos cookies.**
 
