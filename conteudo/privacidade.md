@@ -5,7 +5,7 @@ descricao: Que dados o sítio do Pau Ferro Atelier recolhe, o que guarda no seu 
 
 # Política de privacidade
 
-_Última atualização: 22 de dezembro de 2026_
+_Última atualização: 26 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -39,7 +39,7 @@ O **WhatsApp** é um serviço da Meta. Se optar por falar connosco por aí, a co
 
 ## Durante quanto tempo
 
-Pedidos de orçamento e contactos que não deram origem a encomenda: 12 meses depois da última troca de mensagens. Encomendas, documentos de venda e faturas: 10 anos, por obrigação fiscal (Código do IVA, artigo 52.º). Documentação de garantia: durante o prazo da garantia legal, de 3 anos a contar da entrega, e mais 3 anos.
+Pedidos de orçamento e contactos que não deram origem a encomenda: enquanto fizerem falta para responder. Encomendas, documentos de venda e faturas: 10 anos, por obrigação fiscal (Código do IVA, artigo 52.º). Documentação de garantia: durante o prazo da garantia legal, de 3 anos a contar da entrega, e mais 3 anos.
 
 ## A quem comunicamos
 
