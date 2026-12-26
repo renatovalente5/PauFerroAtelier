@@ -24,6 +24,7 @@ import {
   livroReclamacoes, livroCss, ralHtml, GARANTIA_BENS,
   destinatariosHtml, direitosHtml, FRASE_PAGINA_META, VERSAO,
 } from '../legal-comum/index.mjs';
+import { assinatura } from './assinatura-r-digital.mjs';
 
 /* O Livro entre os marcadores que o CLI da biblioteca escreve, para que uma
    verificação no site publicado (e o verificar-versoes) o encontre. */
@@ -267,6 +268,7 @@ function rodape() {
       </ul>
     </div>
   </div>
+  ${assinatura({ tom: 'escuro' })}
 </footer>`;
 }
 

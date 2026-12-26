@@ -10,6 +10,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { conferirAssinatura } from './assinatura-r-digital.mjs';
 import { CENTROS, LISTA_DGC_URL, CNPD_URL, verificarIdentificacao } from '../legal-comum/index.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -60,6 +61,7 @@ const EXTERNOS_OK = [
   SITE_HOST,
   'wa.me',                    // WhatsApp, sempre a partir de um clique
   'www.livroreclamacoes.pt',  // imposto por lei
+  'r-digital.pt',             // quem fez o site, na faixa do fim do rodapé
   'www.google.com',           // mapa, só depois de consentimento
   'policies.google.com',
   'www.instagram.com', 'www.facebook.com',
@@ -191,6 +193,7 @@ for (const f of paginas) {
     if (!h.includes(t)) mal(rel(f), `o rodapé não tem a ligação "${t}"`);
   }
   if (/Capital social|capital social/.test(h)) mal(rel(f), 'menciona capital social (o cliente é em nome individual)');
+  for (const e of conferirAssinatura(h)) mal(rel(f), e);
 }
 
 /* 10c. a identificação do prestador (DL 7/2004, art. 10.º: nome, morada
