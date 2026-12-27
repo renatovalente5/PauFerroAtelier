@@ -22,7 +22,7 @@ import { createHash } from 'node:crypto';
    da biblioteca, nunca à mão. */
 import {
   livroReclamacoes, livroCss, ralHtml, GARANTIA_BENS,
-  destinatariosHtml, direitosHtml, FRASE_PAGINA_META, VERSAO,
+  destinatariosHtml, direitosHtml, frasePaginaMeta, VERSAO,
 } from '../legal-comum/index.mjs';
 import { assinatura } from './assinatura-r-digital.mjs';
 
@@ -1118,17 +1118,18 @@ const BLOCOS = {
      em Coimbra), e o centro competente é o do domicílio do consumidor. */
   RAL: () => ralHtml({ ambito: 'nacional' }),
   /* 3 anos a contar da entrega (DL 84/2021), dito antes de o cliente ficar
-     vinculado; a cláusula sobre a madeira fica como está, à espera do advogado. */
+     vinculado. O que é natural na madeira diz-se nos termos como informação:
+     nunca como «não é falta de conformidade», que tirava direitos (art. 52.º). */
   GARANTIA: () => `<p>${esc(GARANTIA_BENS)}</p>`,
   /* Quem recebe mesmo dados: a Cloudflare (alojamento, desde 14 dez 2026, e
      DNS), a Microsoft (a caixa Outlook.com do email), a Google (o mapa, só
-     depois do clique) e a Meta (WhatsApp, Instagram e Facebook). Sem
-     formulários, o Renato não é subcontratante aqui. */
+     depois do clique), a Meta (WhatsApp, Instagram e Facebook) e a R-Digital,
+     que mantém o sítio na sua conta da Cloudflare. */
   DESTINATARIOS: () => destinatariosHtml(
-    { alojamento: 'cloudflare', dns: 'cloudflare', email: 'microsoft', mapas: 'google', whatsapp: true, instagram: true, facebookPage: true },
+    { alojamento: 'cloudflare', dns: 'cloudflare', email: 'microsoft', mapas: 'google', whatsapp: true, instagram: Boolean(def.redes.instagram), facebookPage: Boolean(def.redes.facebook), manutencao: { nome: 'R-Digital' } },
     { formato: 'lista' },
   ),
-  META: () => `<p>${esc(FRASE_PAGINA_META)}</p>`,
+  META: () => `<p>${esc(frasePaginaMeta({ facebook: Boolean(def.redes.facebook), instagram: Boolean(def.redes.instagram) }))}</p>`,
   DIREITOS: () => direitosHtml({ email: def.contactos.email }),
 };
 

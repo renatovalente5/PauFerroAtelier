@@ -5,7 +5,7 @@ descricao: Condições de encomenda de peças por medida ao Pau Ferro Atelier, g
 
 # Termos e condições
 
-_Última atualização: 24 de novembro de 2026_
+_Última atualização: 27 de dezembro de 2026_
 
 ## Quem somos
 
@@ -27,14 +27,16 @@ Um orçamento é válido pelo prazo nele indicado. Enquanto não houver acordo e
 
 Como cada peça é feita de raiz, o preço depende da madeira escolhida, das dimensões, do tipo de resina e do acabamento. Por isso não há preços publicados neste sítio.
 
-## Madeira maciça: o que é natural e não é defeito
+## Madeira maciça: o que é natural
 
-A madeira maciça é um material vivo. As seguintes características **fazem parte da peça** e não são falta de conformidade:
+A madeira maciça é um material vivo. É natural encontrar numa peça:
 
 - variação de cor, veio e desenho entre tábuas, e entre a peça e as fotografias deste sítio;
 - nós, fendas naturais e marcas de crescimento;
 - pequenos movimentos da madeira com a variação de humidade e temperatura;
 - diferenças de tonalidade que a madeira desenvolve com a exposição à luz ao longo do tempo.
+
+Dizemo-lo antes da encomenda, para saber o que vai receber. Os seus direitos na garantia, descritos a seguir, são os mesmos.
 
 Cada peça é única precisamente por isto. Uma peça encomendada a partir de uma fotografia deste sítio **não será igual** à da fotografia — será outra peça, com o desenho da tábua que lhe der origem.
 

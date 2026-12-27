@@ -5,7 +5,7 @@ descricao: Que dados o sítio do Pau Ferro Atelier recolhe, o que guarda no seu 
 
 # Política de privacidade
 
-_Última atualização: 26 de dezembro de 2026_
+_Última atualização: 27 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
